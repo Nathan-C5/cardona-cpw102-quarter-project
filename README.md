@@ -1,7 +1,7 @@
 # Recipe Application
 
 ## Project description
-This project is going to create an application to help people that can't find a recipe that the person is looking for.
+This project is going to create a application for people that can't find their recipes. It will also help people to have easier access.
 
 
 ## Author
@@ -15,7 +15,7 @@ The application is going to **REQUIRE** to install **pip** in order to run prope
 ## Running the project
 Once you have installed **pip** to your terminal, make sure to run **pip install pyfood** to your terminal. 
 ## Running the tests
-To start running the tests, insert the following to your terminal:
+To start, insert the following to your terminal:
 
 **from pyfood.utills import Shelf** 
 
