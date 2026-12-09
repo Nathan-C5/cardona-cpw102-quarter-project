@@ -15,7 +15,7 @@ The application is going to **REQUIRE** to install **pip** in order to run prope
 ## Running the project
 Once you have installed **pip** to your terminal, make sure to run **pip install pyfood** to your terminal. 
 ## Running the tests
-To start, insert the following to your terminal:
+To start, insert the following to your codespace:
 
 **from pyfood.utills import Shelf** 
 
