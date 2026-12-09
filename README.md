@@ -8,7 +8,7 @@ This project is going to create a application for people that can't find their r
 Nathan Cardona/Nathan-C5
 
 ## Environment setup
-In order to continue, it will **require** a version of **Python 3.6 or higher.** 
+In order to start, it will **require** a version of **Python 3.6 or higher.** 
 
 ## Dependencies
 The application is going to **REQUIRE** to install **pip** in order to run properly. 
