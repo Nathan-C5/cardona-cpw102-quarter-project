@@ -1,7 +1,7 @@
-# Recipe Application
+# Processing Food Application
 
 ## Project description
-This project is going to create a application for people that can't find their recipes. It will also help people to have easier access.
+This project is going to create a food processing related application for people that would like to see where different foods are being made around the country. 
 
 
 ## Author
