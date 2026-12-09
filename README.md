@@ -1,7 +1,7 @@
 # Processing Food Application
 
 ## Project description
-This project is going to create a food processing related application for people that would like to see where different foods are being made around the country. 
+This project is going to create a food processing related application for people that would like to see where different foods are being made around the world. 
 
 
 ## Author
