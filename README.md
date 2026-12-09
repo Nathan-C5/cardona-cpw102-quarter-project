@@ -19,4 +19,4 @@ To start, insert the following to your terminal:
 
 **from pyfood.utills import Shelf** 
 
-**shelf = Shelf(region='France', month_id=0)** 
+**shelf = Shelf(region='Japan', month_id=0)** 
